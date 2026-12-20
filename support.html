@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<title>Support · SwaraKram™ for macOS</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--paper:#f8f6ee;--ink:#142f2c;--soft:#465f5d;--rule:#c8d3c9;--accent:#006657;--card:#fffef9;--on:#fff;--tint:#e0eee6}
+@media(prefers-color-scheme:dark){:root{--paper:#101e20;--ink:#edf6f0;--soft:#b1c6c2;--rule:#355051;--accent:#83e4c4;--card:#17292a;--on:#102b26;--tint:#203b39}}
+body{margin:auto;max-width:1160px;padding:0 5%;background:var(--paper);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+header,nav,footer,.brand,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:1.4rem}
+header,footer{justify-content:space-between;font-size:.94rem;padding:1.5rem 0}
+header{border-bottom:1px solid var(--rule)}
+a{color:var(--accent);text-underline-offset:.24em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+.brand,nav a{color:var(--ink);text-decoration:none;font-weight:600}
+.brand{gap:.6rem;font-size:1.24rem;letter-spacing:-.04em}
+nav a:hover,nav [aria-current]{text-decoration:underline;color:var(--accent)}
+main{margin:clamp(2.7rem,7vw,6rem) auto;max-width:740px}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.045em}
+h1{font-size:clamp(2.75rem,6vw,4.65rem);margin:.25em 0}
+h2{font-size:2rem;margin:1.6em 0 .6em}
+p,li,footer{color:var(--soft)}
+.tag{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.15em;text-transform:uppercase}
+.hero{max-width:none;display:grid;grid-template-columns:1.1fr 1fr;gap:5%;align-items:center;min-height:48vh}
+.art{width:100%;height:auto;display:block}
+.actions{margin-top:2rem;gap:1rem}
+.button{display:inline-block;text-decoration:none;text-align:center;background:var(--accent);color:var(--on);padding:.72em 1.25em;border-radius:2em;font-weight:600}
+.button:hover{opacity:.86}
+aside{padding:1.4rem;background:var(--tint);border-radius:1rem;margin:1.6rem 0}
+aside p{margin:.4rem 0}
+details{padding:1rem 1.1rem;background:var(--card);border:1px solid var(--rule);border-radius:.8rem;margin:.7rem 0}
+summary{cursor:pointer;font-weight:600}
+summary::marker{color:var(--accent)}
+details p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--rule);font-size:.85rem;gap:.8rem}
+@media(max-width:820px){.hero{display:flex;flex-direction:column;align-items:start;gap:2.3rem}.art{max-width:480px;align-self:center}header,nav{gap:1rem}}
+@media(max-width:480px){header{padding:1rem 0}nav{width:100%;justify-content:space-between}body{font-size:16px}.actions{gap:.85rem}}
+@media print{details>p{display:block}header nav,footer nav,.art{display:none}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="var(--accent)"/><path d="M8 16v5m5-11v16m5-19v22m5-16v10m5-8v5" stroke="var(--on)" stroke-width="2.8" stroke-linecap="round"/></svg>SwaraKram™</a>
+<nav aria-label="Main"><a href="index.html">Home</a> <a href="support.html" aria-current="page">Support</a> <a href="privacy.html">Privacy policy</a></nav></header>
+<main>
+<div class="tag">SwaraKram™ for macOS</div><h1>Support</h1>
+<aside><strong>Email Abhishek Padmanabhan</strong><p><a href="mailto:abhishek.padmanabhan@gmail.com">abhishek.padmanabhan@gmail.com</a></p>
+<p>Include your macOS version, Mac chip, SwaraKram version, what you tried and the exact error. Remove private file paths and account details. Please leave recordings, passwords and proof archives out of your message.</p></aside>
+<h2>Getting started</h2>
+<ol><li>On an Apple silicon Mac, choose <strong>Add audio</strong> and select MP3, WAV, AIFF or FLAC files. Keep the originals where they are.</li>
+<li>Let the initial analysis finish. First use may require internet access and extra disk space for models.</li>
+<li>Open a song with two versions in <strong>Song library</strong>. Choose the second take, select <strong>Blind A/B listen</strong> and pick a passage. Listen before choosing <strong>Reveal takes</strong>.</li></ol>
+<h2>Common questions</h2>
+<details><summary>Why is a recording missing?</summary><p>SwaraKram stores a reference to the original file. Reconnect the drive, make cloud-only files available locally and use the relink option to select the folder containing the originals. Grant access when macOS asks.</p></details>
+<details><summary>Can SwaraKram change my original files?</summary><p>Analysis reads your files. A confirmed metadata or lyrics write can change the original file and its fingerprint. Keep a backup. Create fresh timestamp evidence after changing tags. Mastering produces a separate file.</p></details>
+<details><summary>Why is analysis or artwork taking a long time?</summary><p>Check the processing queue for paused or failed jobs. Resume processing if paused. Allow several gigabytes of free space for downloads and working files. Check your connection before retrying the failed step. Clearing the library deletes internal records and is unnecessary for a retry.</p></details>
+<details><summary>Why are my lyrics out of sync?</summary><p>Check that the lyrics match the selected recording and its arrangement. Correct the text, rerun timing and review the preview before embedding lyrics. Singing, overlapping voices and background instruments can affect timing.</p></details>
+<details><summary>Where are my exports?</summary><p>In Finder, open Downloads and look for the SwaraKram folder and the song’s subfolder. For a browser download, check the browser’s download history. Keep independent backups of your evidence ZIPs.</p></details>
+<details><summary>Does a timestamp establish copyright ownership?</summary><p>A verified timestamp supports the existence of a particular record by a point in time. It does not determine who wrote a song or owns the rights. Use Settings to verify a saved evidence ZIP.</p></details>
+<details><summary>Can I use SwaraKram offline?</summary><p>Audio analysis runs on your Mac with locally available models. Model downloads, reference and footage lookups, external timestamps and YouTube uploads need an internet connection. You can render a video locally without connecting a YouTube account.</p></details>
+<details><summary>Why did my YouTube upload fail?</summary><p>Check the connected Google account and channel in Settings. Reconnect if authorization expired. You can also open YouTube Studio and upload the exported file yourself. Check visibility before sharing.</p></details>
+<details><summary>How do I remove a library?</summary><p>Save the exports and evidence you need first. In Overview, use the option to clear the active library and read the confirmation carefully. This permanently removes internal records. Original recordings and previously exported files remain on disk.</p></details>
+</main>
+<footer><span>© 2026 Abhishek Padmanabhan. All rights reserved.</span><nav aria-label="Footer"><a href="index.html">Home</a> <a href="support.html" aria-current="page">Support</a> <a href="privacy.html">Privacy policy</a></nav></footer>
+</body>
+</html>
