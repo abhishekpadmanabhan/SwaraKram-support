@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>SwaraKram™ for Mac · Plans and purchase information</title>
+<title>SwaraKram™ for Mac · A listening companion for your next release</title>
 <style>
 :root {color-scheme:light dark;--paper:#faf9f4;--ink:#172e2c;--accent:#00664e;--rule:#b5cbc1;--tint:#e2f2eb}
 @media (prefers-color-scheme:dark){:root{--paper:#10211f;--ink:#eff6ef;--accent:#8bdfbb;--rule:#49635b;--tint:#1a3831}}
@@ -17,33 +17,69 @@ h2{font-size:1.5rem}article{flex:1 1 17rem;padding:1.3rem;border:1px solid var(-
 article:last-child{background:var(--tint)}h3{margin:0}strong{color:var(--accent)}
 section{padding-block:1rem;border-bottom:1px solid var(--rule);scroll-margin-top:1rem}
 footer{font-size:.92rem;margin-top:2rem}
+
+header{padding:1rem 0 2rem}header h1{max-width:18ch;letter-spacing:-.035em;text-wrap:balance}
+.lead{font-size:1.17rem;max-width:57ch}
+.preview{padding:1rem 1.35rem;background:var(--tint);border-radius:1rem;margin:1.5rem 0}
+.preview p{margin:.3rem 0}.listening{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}
+.listening h3{font-size:1.08rem}.listening p{margin:.4rem 0}code{overflow-wrap:anywhere}
+details{padding:1rem 0}summary{cursor:pointer;color:var(--accent);font-weight:650}
 </style>
 </head>
 <body>
 <main>
 <header>
-<strong>SwaraKram™ for Mac · Pre-release</strong>
-<h1>From a first listen to a finished release</h1>
-<p>Organise your music, analyse recordings, transcribe lyrics and create lyric videos in one Mac app. Designed for Apple silicon and macOS 26.</p>
-<p>Sales are closed while we test the Mac installer and checkout. No payment is being taken.</p>
+<strong>SwaraKram™ for Mac</strong>
+<h1>“Can you listen to this with me?”</h1>
+<p class="lead">Sometimes you’ve played your song so many times you can’t tell which take you like anymore. SwaraKram helps you listen again, find the moments you’re unsure about and get ready to share your music.</p>
+<div class="preview"><strong>Try this with two versions of your song</strong>
+<p>Hide the names. Play the clips at the same loudness. Which ending makes you want to hear the song again? Reveal the takes when you’ve made up your mind.</p></div>
+<p>For Apple silicon Macs running macOS 26 or later. <a href="#setup">Check what you’ll need</a>.</p>
+<p><strong><a href="https://github.com/abhishekpadmanabhan/SwaraKram-support/releases/tag/v1.0.8">Download SwaraKram™ Free</a></strong> · Version 1.0.8 for Apple silicon</p><p><a href="https://github.com/abhishekpadmanabhan/SwaraKram-support/releases/download/v1.0.8/SwaraKram-1.0.8-arm64.dmg">Mac installer</a> · <a href="https://github.com/abhishekpadmanabhan/SwaraKram-support/releases/download/v1.0.8/SHA256SUMS.txt">Verify checksums</a> · <a href="https://github.com/abhishekpadmanabhan/SwaraKram-support/releases/download/v1.0.8/SwaraKram-Third-Party-Sources.zip">Third-party sources</a></p>
 </header>
 <nav aria-label="Purchase information">
-<a href="#plans">Plans</a><a href="#terms">Terms and conditions</a><a href="#refunds">Refunds and cancellation</a>
+<a href="#listen">Explore Free</a><a href="#plans">Plans</a><a href="#terms">Terms and conditions</a><a href="#refunds">Refunds and cancellation</a>
 <a href="#privacy">Purchase privacy</a><a href="https://abhishekpadmanabhan.github.io/SwaraKram-support/privacy.html">App privacy policy</a>
 <a href="https://abhishekpadmanabhan.github.io/SwaraKram-support/support.html">Support</a>
 </nav>
+<section id="listen">
+<h2>Bring a rough demo. Start with one question.</h2>
+<div class="listening">
+<div><h3>How does the song feel?</h3><p>See where the energy rises and how the mood shifts. Explore tempo, key, genre and instruments on your Mac, with no monthly analysis credits to count.</p></div>
+<div><h3>Does that word sound rushed?</h3><p>Jump to a vocal cue and listen in context. A change in tone or a long held note might be just what you wanted.</p></div>
+<div><h3>Which take do I prefer?</h3><p>Keep versions together and switch between short clips in a blind comparison. Decide by ear before you see the filenames.</p></div>
+<div><h3>What did I finish today?</h3><p>Save lyrics, notes and credits with a signed record of your recording. You can request a timestamp and verify the exported bundle later. A timestamp cannot prove authorship.</p></div>
+</div>
+<p>All four tools are free. Music analysis runs locally. The first analysis may download models. Optional timestamp requests send digital fingerprints to external services.</p>
+</section>
 <section id="plans">
 <h2>Choose how you work</h2>
 <div class="plans">
-<article><h3>Free</h3><p><strong>$0 · No subscription</strong></p><p>Listen to your tracks, review your library, make manual edits and access your saved exports.</p></article>
-<article><h3>Pro</h3><p><strong>US$229.99 per year</strong></p><p>Add lyric transcription, lyric video creation, cover design, track scoring, mastering and release planning.</p><p>Renews annually until cancelled. The checkout will show your currency, applicable taxes, final total and renewal terms before you pay.</p></article>
+<article><h3>Free</h3><p><strong>$0 · No subscription</strong></p><p>Analyse recordings locally, check vocal cues, compare takes blind and keep dated records. Organise your library and revisit saved exports.</p></article>
+<article><h3>Pro</h3><p><strong>US$229.99 per year</strong></p><p>When you’re preparing a release, transcribe lyrics, master a track, design a cover, create a lyric video and plan the release. Pro also includes track scoring and catalogue search.</p><p>Renews annually until cancelled. The checkout will show your currency, applicable taxes, final total and renewal terms before you pay.</p></article>
 </div>
 <p>Some tools require additional model downloads, storage and an internet connection. Results vary with the recording. Automated assessments cannot establish authorship.</p>
+</section>
+<section id="setup">
+<h2>Install SwaraKram™ on Mac</h2>
+<p>Requires Apple silicon and macOS 26 or later. No extra software is required. Apple has not notarized this app or verified its developer. Your Mac may prevent it from opening. Test Free before paying for Pro.</p>
+<p>Download only from the official release. Compare the installer SHA-256 with SHA256SUMS.txt. In Terminal, run <code>shasum -a 256 ~/Downloads/SwaraKram-1.0.8-arm64.dmg</code> and compare all 64 characters. A match checks file integrity, not publisher identity.</p>
+<ol>
+<li><strong>Install.</strong> Open the verified disk image. Drag the app onto Applications, eject the disk and launch it from Applications.
+<figure style="padding:1em;text-align:center;border:1px solid;border-radius:12px"><span aria-hidden="true">🎵</span> SwaraKram™　 ⟶　 <span aria-hidden="true">📁</span> Applications</figure></li>
+<li><strong>Read the alert.</strong> If macOS cannot verify SwaraKram, select Done. Stop for a malware, damage or revoked software warning, or if the checksum differs.</li>
+<li><strong>Decide whether to trust this app.</strong> Only if you trust the verified release, open System Settings → Privacy &amp; Security. Scroll down to Security and look for SwaraKram.
+<figure style="padding:1em;border:1px solid;border-radius:12px"><strong>Privacy &amp; Security</strong><hr>SwaraKram™ was blocked　<span style="display:inline-block;padding:0.3em 0.6em;border:1px solid;border-radius:8px">Open Anyway</span><figcaption>Illustration of the setting for this app only</figcaption></figure>
+Select Open Anyway for SwaraKram, review the second warning and confirm only if you accept the risk. Your Mac may require administrator authentication. Keep Gatekeeper enabled. If the option is unavailable, contact support or your IT administrator.</li>
+<li><strong>Start listening.</strong> Import audio, play tracks and save lyrics without additional software. For AI features, choose Model downloads in Overview. Review size and storage before confirming. Downloads retrieve model files from Hugging Face or OpenAI. Audio is processed on your Mac.</li>
+</ol>
+<p><a href="https://support.apple.com/en-us/102445">Apple’s safety guidance</a> · <a href="mailto:abhishek.padmanabhan@gmail.com">Get support</a></p>
+<p>Audio and video processing use macOS Core Audio and AVFoundation. Matching third-party sources accompany the installer.</p>
 </section>
 <section id="terms">
 <h2>Terms and conditions</h2>
 <p>Abhishek Padmanabhan develops and supports SwaraKram. For purchases through Paddle, Paddle acts as the merchant of record and handles checkout, billing and transaction taxes under its <a href="https://www.paddle.com/legal/buyer-terms">buyer terms</a>.</p>
-<p>Pro gives the subscriber a non-exclusive licence to use Pro features for the paid term. After a confirmed payment, you receive an activation licence by email. Enter it in Settings. Keep your licence private. When the paid term ends without renewal, the app returns to Free. Saved exports remain available.</p>
+<p>Pro gives the subscriber a non-exclusive licence to use Pro features for the paid term. After Paddle confirms payment, return to your activation tab to collect the private code. Save it in a password manager and enter it in Settings. If you started from the app, you can instead approve the matching Mac ID in the activation tab. The licence service holds the one-time handoff for up to three minutes. Contact support with your order reference if you lose access. Never email the code. Pro requires an internet connection for initial activation and at least once every seven days, within the paid term. When the paid term ends without renewal, the app returns to Free. Saved exports remain available.</p>
 <p>Use recordings, images and lyrics you have permission to use. Check permissions and any attribution requirements before distributing your work. The licences supplied with third-party components continue to apply. These terms preserve your statutory rights.</p>
 </section>
 <section id="refunds">
@@ -54,7 +90,7 @@ footer{font-size:.92rem;margin-top:2rem}
 <section id="privacy">
 <h2>Purchase privacy</h2>
 <p>Paddle processes your checkout, contact, payment and tax details under its <a href="https://www.paddle.com/legal/privacy">privacy policy</a>. The developer uses your email, order reference and subscription status to deliver licences, handle renewals and help with purchase issues. Keep payment details out of support emails.</p>
-<p>The app stores the activation licence locally on your Mac. The developer retains licence and transaction records for fulfilment, support and applicable accounting obligations. For access or deletion requests, contact <a href="mailto:abhishek.padmanabhan@gmail.com">Abhishek Padmanabhan</a>.</p>
+<p>The app saves your activation code in macOS Keychain and a signed licence on your Mac. It checks subscription status at launch, about every six hours and when needed to recover from connection failures. The licensing service on Cloudflare receives the code over HTTPS and processes network information such as your IP address. It stores a digest of the code, payment and subscription identifiers, term dates and refund or cancellation status. Licence checks do not send your recordings, lyrics or library. The developer retains licence and transaction records for fulfilment, support and applicable accounting obligations. For access or deletion requests, contact <a href="mailto:abhishek.padmanabhan@gmail.com">Abhishek Padmanabhan</a>.</p>
 </section>
 <footer>© 2026 Abhishek Padmanabhan. All rights reserved.</footer>
 </main>
